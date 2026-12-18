@@ -1,12 +1,20 @@
 ## Analyzers (7)
 
-### MSEntraID_GetDirectoryRoles `v1.0`
-List the Microsoft Entra ID directory roles (built-in admin roles) directly assigned to a user, to help prioritize investigations involving privileged accounts.
+### MSEntraID_GetUserInfo `v1.0`
+Get information about the user from Microsoft Entra ID, using mail or user identifier (UPN/sAMAccountName/employeeId)
 
-- **Author:** 3lina, StrangeBee
+- **Author:** Fabien Bloume, StrangeBee
 - **License:** AGPL-V3
-- **Data Types:** `mail`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/MSEntraID/MSEntraID_GetDirectoryRoles.json)
+- **Data Types:** `mail`, `other`, `user`, `username`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/MSEntraID/MSEntraID_GetUserInfo.json)
+
+### MSEntraID_GetManagedDevicesInfo `v1.0`
+Get Microsoft Intune Managed Device(s) Details from hostname or mail
+
+- **Author:** Fabien Bloume, StrangeBee
+- **License:** AGPL-V3
+- **Data Types:** `mail`, `hostname`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/MSEntraID/MSEntraID_GetManagedDevicesInfo.json)
 
 ### MSEntraID_GetDirectoryAuditLogs `v1.0`
 Pull Microsoft Entra ID directory audit logs for a user within the specified timeframe.
@@ -15,14 +23,6 @@ Pull Microsoft Entra ID directory audit logs for a user within the specified tim
 - **License:** AGPL-V3
 - **Data Types:** `mail`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/MSEntraID/MSEntraID_GetDirectoryAuditLogs.json)
-
-### MSEntraID_GetUserInfo `v1.0`
-Get information about the user from Microsoft Entra ID, using mail or user identifier (UPN/sAMAccountName/employeeId)
-
-- **Author:** Fabien Bloume, StrangeBee
-- **License:** AGPL-V3
-- **Data Types:** `mail`, `other`, `user`, `username`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/MSEntraID/MSEntraID_GetUserInfo.json)
 
 ### MSEntraID_GetRiskyUser `v1.0`
 Retrieve Microsoft Entra ID Identity Protection risk information for a user: current risk state (riskyUsers) and risk detection history (riskDetections). Requires Entra ID P1/P2.
@@ -48,41 +48,17 @@ Pull all Microsoft Entra ID sign ins across the tenant that originated from a gi
 - **Data Types:** `ip`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/MSEntraID/MSEntraID_GetSignInsByIP.json)
 
-### MSEntraID_GetManagedDevicesInfo `v1.0`
-Get Microsoft Intune Managed Device(s) Details from hostname or mail
+### MSEntraID_GetDirectoryRoles `v1.0`
+List the Microsoft Entra ID directory roles (built-in admin roles) directly assigned to a user, to help prioritize investigations involving privileged accounts.
 
-- **Author:** Fabien Bloume, StrangeBee
+- **Author:** 3lina, StrangeBee
 - **License:** AGPL-V3
-- **Data Types:** `mail`, `hostname`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/MSEntraID/MSEntraID_GetManagedDevicesInfo.json)
+- **Data Types:** `mail`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/MSEntraID/MSEntraID_GetDirectoryRoles.json)
 
 ---
 
 ## Responders (5)
-
-### MSEntraID_revokeSignInSessions `v1.1`
-Invalidates all the refresh tokens issued to applications for a Microsoft Entra ID user (as well as session cookies in a user's browser)
-
-- **Author:** Daniel Weiner @dmweiner; revised by @jahamilto; Fabien Bloume, StrangeBee
-- **License:** AGPL-V3
-- **Data Types:** `thehive:case_artifact`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/MSEntraID/MSEntraID_revokeSignInSessions.json)
-
-### MSEntraID_ForcePasswordResetWithMFA `v1.0`
-Force password reset at next login with MFA verification before password change for a User Principal Name. (mail)
-
-- **Author:** nusatanra-self, StrangeBee
-- **License:** AGPL-V3
-- **Data Types:** `thehive:case_artifact`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/MSEntraID/MSEntraID_ForcePasswordResetWithMFA.json)
-
-### MSEntraID_disableUser `v1.0`
-Disable user in Microsoft Entra ID for a User Principal Name. (mail)
-
-- **Author:** nusatanra-self, StrangeBee
-- **License:** AGPL-V3
-- **Data Types:** `thehive:case_artifact`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/MSEntraID/MSEntraID_disableUser.json)
 
 ### MSEntraID_ForcePasswordReset `v1.0`
 Force password reset at next login for a User Principal Name. (mail)
@@ -92,6 +68,14 @@ Force password reset at next login for a User Principal Name. (mail)
 - **Data Types:** `thehive:case_artifact`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/MSEntraID/MSEntraID_ForcePasswordReset.json)
 
+### MSEntraID_ForcePasswordResetWithMFA `v1.0`
+Force password reset at next login with MFA verification before password change for a User Principal Name. (mail)
+
+- **Author:** nusatanra-self, StrangeBee
+- **License:** AGPL-V3
+- **Data Types:** `thehive:case_artifact`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/MSEntraID/MSEntraID_ForcePasswordResetWithMFA.json)
+
 ### MSEntraID_enableUser `v1.0`
 Enable user in Microsoft Entra ID for a User Principal Name. (mail)
 
@@ -99,3 +83,19 @@ Enable user in Microsoft Entra ID for a User Principal Name. (mail)
 - **License:** AGPL-V3
 - **Data Types:** `thehive:case_artifact`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/MSEntraID/MSEntraID_enableUser.json)
+
+### MSEntraID_revokeSignInSessions `v1.1`
+Invalidates all the refresh tokens issued to applications for a Microsoft Entra ID user (as well as session cookies in a user's browser)
+
+- **Author:** Daniel Weiner @dmweiner; revised by @jahamilto; Fabien Bloume, StrangeBee
+- **License:** AGPL-V3
+- **Data Types:** `thehive:case_artifact`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/MSEntraID/MSEntraID_revokeSignInSessions.json)
+
+### MSEntraID_disableUser `v1.0`
+Disable user in Microsoft Entra ID for a User Principal Name. (mail)
+
+- **Author:** nusatanra-self, StrangeBee
+- **License:** AGPL-V3
+- **Data Types:** `thehive:case_artifact`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/MSEntraID/MSEntraID_disableUser.json)
