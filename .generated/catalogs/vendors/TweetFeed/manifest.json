@@ -1,0 +1,49 @@
+{
+  "id": "TweetFeed",
+  "name": "TweetFeed",
+  "description": "",
+  "category": "",
+  "tags": [],
+  "homepage": "",
+  "logo": {},
+  "useCases": [],
+  "externalIntegrations": [],
+  "displayOnWebsite": true,
+  "visibility": "low",
+  "registration_required": false,
+  "subscription_required": false,
+  "free_subscription": false,
+  "integrations": {
+    "analyzers": [
+      {
+        "name": "TweetFeed",
+        "version": "1.0",
+        "author": "Daniel López, TweetFeed",
+        "license": "AGPL-V3",
+        "description": "Check an IP, domain, URL or hash (MD5, SHA256) against TweetFeed, a free feed of indicators of compromise collected from posts on X by security researchers.",
+        "dataTypes": [
+          "ip",
+          "domain",
+          "fqdn",
+          "url",
+          "hash"
+        ],
+        "file": ".upstream/cortex/analyzers/TweetFeed/TweetFeed.json",
+        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/TweetFeed/TweetFeed.json",
+        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/TweetFeed/TweetFeed.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/TweetFeed/TweetFeed.json",
+        "integration_type": null
+      }
+    ],
+    "responders": [],
+    "functions": []
+  },
+  "stats": {
+    "totalAnalyzers": 1,
+    "totalResponders": 0,
+    "totalFunctions": 0,
+    "totalUseCases": 0,
+    "totalExternalIntegrations": 0,
+    "total": 1
+  }
+}

@@ -1,7 +1,7 @@
 ## Analyzers (1)
 
-### ClusterHawk `v1.0`
-ClusterHawk prediction analyzer for IP address threat intelligence using pre-trained models
+### ClusterHawk `v2.0`
+Place a public IP address on one of your ClusterHawk models and report its cluster, the kind of prediction and the signals behind it
 
 - **Author:** Marvin Uku, Chawkr
 - **License:** AGPL-V3

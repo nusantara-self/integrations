@@ -1,6 +1,6 @@
 ## Analyzers (3)
 
-### JoeSandbox_Url_Analysis `v2.0`
+### JoeSandbox_Url_Analysis `v2.1`
 Joe Sandbox URL analysis.
 
 - **Author:** CERT-BDF
@@ -8,7 +8,7 @@ Joe Sandbox URL analysis.
 - **Data Types:** `url`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JoeSandbox/JoeSandbox_Url_Analysis.json)
 
-### JoeSandbox_File_Analysis_Noinet `v3.0`
+### JoeSandbox_File_Analysis_Noinet `v3.1`
 Joe Sandbox file analysis without Internet access.
 
 - **Author:** CERT-BDF
@@ -16,7 +16,7 @@ Joe Sandbox file analysis without Internet access.
 - **Data Types:** `file`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JoeSandbox/JoeSandbox_File_Analysis_Noinet.json)
 
-### JoeSandbox_File_Analysis_Inet `v3.0`
+### JoeSandbox_File_Analysis_Inet `v3.1`
 Joe Sandbox file analysis with Internet access.
 
 - **Author:** CERT-BDF

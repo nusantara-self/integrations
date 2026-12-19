@@ -4,9 +4,9 @@ Integrations that are either free to use or run locally without external depende
 
 ## Summary
 
-- **Total Analyzers:** 85 (14 local, 71 free)
+- **Total Analyzers:** 86 (14 local, 72 free)
 - **Total Responders:** 14 (2 local, 12 free)
-- **Total Integrations:** 99
+- **Total Integrations:** 100
 
 ## Analyzers
 
@@ -63,12 +63,12 @@ Parse files in several formats such as OLE and OpenXML to detect VBA macros, ext
 </details>
 
 <details>
-<summary><strong>Msg_Parser</strong> <code>v3.1</code> [Local] - MsgParser</summary>
+<summary><strong>Msg_Parser</strong> <code>v4.0</code> [Local] - MsgParser</summary>
 
 **Vendor:** [MsgParser](vendors/MsgParser/overview)
 **Data Types:** `file`
 
-Parse Outlook MSG files and extract the main artifacts.
+Parse Outlook MSG files: sender, authentication results, body, links and attachments. Optionally shows a picture of the message as the reader sees it and offers attached files and body pictures as observables.
 
 </details>
 
@@ -821,6 +821,16 @@ Scan URLs on urlscan.io
 **Data Types:** `ip`, `domain`, `hash`, `fqdn`, `url`
 
 Search IPs, domains, hashes or URLs on urlscan.io
+
+</details>
+
+<details>
+<summary><strong>VPNDetection</strong> <code>v1.0</code> [Free] - VPNDetection</summary>
+
+**Vendor:** [VPNDetection](vendors/VPNDetection/overview)
+**Data Types:** `ip`
+
+Check an IP address for VPN, privacy relay, Tor, proxy, hosting and CDN use with VPNDetection. No API key needed.
 
 </details>
 

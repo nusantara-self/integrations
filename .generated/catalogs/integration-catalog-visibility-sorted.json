@@ -1,10 +1,10 @@
 {
   "metadata": {
     "description": "Vendors sorted by visibility tier (high, medium, low), then alphabetically",
-    "totalVendors": 205,
+    "totalVendors": 207,
     "highCount": 20,
     "mediumCount": 0,
-    "lowCount": 185
+    "lowCount": 187
   },
   "high": [
     {
@@ -4144,10 +4144,10 @@
         "analyzers": [
           {
             "name": "ClusterHawk",
-            "version": "1.0",
+            "version": "2.0",
             "author": "Marvin Uku, Chawkr",
             "license": "AGPL-V3",
-            "description": "ClusterHawk prediction analyzer for IP address threat intelligence using pre-trained models",
+            "description": "Place a public IP address on one of your ClusterHawk models and report its cluster, the kind of prediction and the signals behind it",
             "dataTypes": [
               "ip"
             ],
@@ -7486,7 +7486,56 @@
       "subscription_required": true,
       "free_subscription": false,
       "integrations": {
-        "analyzers": [],
+        "analyzers": [
+          {
+            "name": "JAMFProtect_ComplianceReport",
+            "version": "1.0",
+            "author": "Fabien Bloume, StrangeBee",
+            "license": "AGPL-V3",
+            "description": "Get the JAMF Protect compliance scorecard (pass/fail/disabled technical controls) for a hostname",
+            "dataTypes": [
+              "hostname",
+              "fqdn"
+            ],
+            "file": ".upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json",
+            "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json",
+            "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json",
+            "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json",
+            "integration_type": "external_api"
+          },
+          {
+            "name": "JAMFProtect_GetAlerts",
+            "version": "1.0",
+            "author": "Fabien Bloume, StrangeBee",
+            "license": "AGPL-V3",
+            "description": "Get recent JAMF Protect alerts (analytics matches, device control events, ...) for a hostname",
+            "dataTypes": [
+              "hostname",
+              "fqdn"
+            ],
+            "file": ".upstream/cortex/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json",
+            "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json",
+            "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json",
+            "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json",
+            "integration_type": "external_api"
+          },
+          {
+            "name": "JAMFProtect_ComputerReport",
+            "version": "1.0",
+            "author": "Fabien Bloume, StrangeBee",
+            "license": "AGPL-V3",
+            "description": "Get the JAMF Protect computer/device report (OS, agent version, connection status, plan, full disk access, ...) for a hostname",
+            "dataTypes": [
+              "hostname",
+              "fqdn"
+            ],
+            "file": ".upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json",
+            "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json",
+            "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json",
+            "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json",
+            "integration_type": "external_api"
+          }
+        ],
         "responders": [
           {
             "name": "JAMFProtect_removeHashfromPreventList",
@@ -7533,12 +7582,12 @@
         ]
       },
       "stats": {
-        "totalAnalyzers": 0,
+        "totalAnalyzers": 3,
         "totalResponders": 2,
         "totalFunctions": 1,
         "totalUseCases": 0,
         "totalExternalIntegrations": 0,
-        "total": 3
+        "total": 6
       }
     },
     {
@@ -7596,7 +7645,7 @@
         "analyzers": [
           {
             "name": "JoeSandbox_Url_Analysis",
-            "version": "2.0",
+            "version": "2.1",
             "author": "CERT-BDF",
             "license": "AGPL-V3",
             "description": "Joe Sandbox URL analysis.",
@@ -7611,7 +7660,7 @@
           },
           {
             "name": "JoeSandbox_File_Analysis_Noinet",
-            "version": "3.0",
+            "version": "3.1",
             "author": "CERT-BDF",
             "license": "AGPL-V3",
             "description": "Joe Sandbox file analysis without Internet access.",
@@ -7626,7 +7675,7 @@
           },
           {
             "name": "JoeSandbox_File_Analysis_Inet",
-            "version": "3.0",
+            "version": "3.1",
             "author": "CERT-BDF",
             "license": "AGPL-V3",
             "description": "Joe Sandbox file analysis with Internet access.",
@@ -9027,14 +9076,17 @@
       "externalIntegrations": [],
       "displayOnWebsite": true,
       "visibility": "low",
+      "registration_required": false,
+      "subscription_required": false,
+      "free_subscription": false,
       "integrations": {
         "analyzers": [
           {
             "name": "Msg_Parser",
-            "version": "3.1",
-            "author": "CERT-BDF",
+            "version": "4.0",
+            "author": "CERT-BDF; Fabien Bloume, StrangeBee",
             "license": "AGPL-V3",
-            "description": "Parse Outlook MSG files and extract the main artifacts.",
+            "description": "Parse Outlook MSG files: sender, authentication results, body, links and attachments. Optionally shows a picture of the message as the reader sees it and offers attached files and body pictures as observables.",
             "dataTypes": [
               "file"
             ],
@@ -12802,6 +12854,55 @@
       }
     },
     {
+      "id": "TweetFeed",
+      "name": "TweetFeed",
+      "description": "",
+      "category": "",
+      "tags": [],
+      "homepage": "",
+      "logo": {},
+      "useCases": [],
+      "externalIntegrations": [],
+      "displayOnWebsite": true,
+      "visibility": "low",
+      "registration_required": false,
+      "subscription_required": false,
+      "free_subscription": false,
+      "integrations": {
+        "analyzers": [
+          {
+            "name": "TweetFeed",
+            "version": "1.0",
+            "author": "Daniel López, TweetFeed",
+            "license": "AGPL-V3",
+            "description": "Check an IP, domain, URL or hash (MD5, SHA256) against TweetFeed, a free feed of indicators of compromise collected from posts on X by security researchers.",
+            "dataTypes": [
+              "ip",
+              "domain",
+              "fqdn",
+              "url",
+              "hash"
+            ],
+            "file": ".upstream/cortex/analyzers/TweetFeed/TweetFeed.json",
+            "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/TweetFeed/TweetFeed.json",
+            "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/TweetFeed/TweetFeed.json",
+            "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/TweetFeed/TweetFeed.json",
+            "integration_type": null
+          }
+        ],
+        "responders": [],
+        "functions": []
+      },
+      "stats": {
+        "totalAnalyzers": 1,
+        "totalResponders": 0,
+        "totalFunctions": 0,
+        "totalUseCases": 0,
+        "totalExternalIntegrations": 0,
+        "total": 1
+      }
+    },
+    {
       "id": "UnshortenLink",
       "name": "UnshortenLink",
       "description": "",
@@ -13211,6 +13312,51 @@
       }
     },
     {
+      "id": "VPNDetection",
+      "name": "VPNDetection",
+      "description": "",
+      "category": "",
+      "tags": [],
+      "homepage": "",
+      "logo": {},
+      "useCases": [],
+      "externalIntegrations": [],
+      "displayOnWebsite": true,
+      "visibility": "low",
+      "registration_required": false,
+      "subscription_required": false,
+      "free_subscription": true,
+      "integrations": {
+        "analyzers": [
+          {
+            "name": "VPNDetection",
+            "version": "1.0",
+            "author": "VPNDetection",
+            "license": "AGPL-V3",
+            "description": "Check an IP address for VPN, privacy relay, Tor, proxy, hosting and CDN use with VPNDetection. No API key needed.",
+            "dataTypes": [
+              "ip"
+            ],
+            "file": ".upstream/cortex/analyzers/VPNDetection/VPNDetection.json",
+            "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/VPNDetection/VPNDetection.json",
+            "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/VPNDetection/VPNDetection.json",
+            "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/VPNDetection/VPNDetection.json",
+            "integration_type": null
+          }
+        ],
+        "responders": [],
+        "functions": []
+      },
+      "stats": {
+        "totalAnalyzers": 1,
+        "totalResponders": 0,
+        "totalFunctions": 0,
+        "totalUseCases": 0,
+        "totalExternalIntegrations": 0,
+        "total": 1
+      }
+    },
+    {
       "id": "Vulners",
       "name": "Vulners",
       "description": "",
@@ -13288,7 +13434,7 @@
         "analyzers": [
           {
             "name": "Watcher_Check",
-            "version": "1.0",
+            "version": "1.1",
             "author": "THA-CERT // YNE",
             "license": "AGPL-V3",
             "description": "Check if a domain is monitored in Watcher (Legitimate Domain and/or Website Monitoring modules) and retrieve all details.",
@@ -13305,7 +13451,7 @@
         "responders": [
           {
             "name": "Watcher_Transfer",
-            "version": "1.1",
+            "version": "1.2",
             "author": "THA-CERT // YNE",
             "license": "AGPL-V3",
             "description": "Transfer domain between Watcher modules. Required tag: watcher:module=LegitDomain|WebsiteMonitoring (DESTINATION module). Transfer TO LegitDomain: watcher:repurchased=Yes/No (required), watcher:contact=email (optional). Transfer TO WebsiteMonitoring: watcher:legitimacy=2-6 (required), watcher:takedown_request=Yes/No, watcher:legal_team=Yes/No, watcher:blocking_request=Yes/No",
@@ -13320,7 +13466,7 @@
           },
           {
             "name": "Watcher_Update",
-            "version": "1.1",
+            "version": "1.2",
             "author": "THA-CERT // YNE",
             "license": "AGPL-V3",
             "description": "Update domain in Watcher. Required tags: watcher:module=LegitDomain|WebsiteMonitoring. For LegitDomain: watcher:repurchased=Yes/No, watcher:contact=email (optional). For WebsiteMonitoring: watcher:legitimacy=2-6, watcher:takedown_request=Yes/No, watcher:legal_team=Yes/No, watcher:blocking_request=Yes/No",
@@ -13335,7 +13481,7 @@
           },
           {
             "name": "Watcher_Add",
-            "version": "1.1",
+            "version": "1.2",
             "author": "THA-CERT // YNE",
             "license": "AGPL-V3",
             "description": "Add domain to Watcher. Required tags: watcher:module=LegitDomain|WebsiteMonitoring. For LegitDomain: watcher:repurchased=Yes/No (required), watcher:contact=email (optional). For WebsiteMonitoring: watcher:legitimacy=2-6 (required), watcher:takedown_request=Yes/No, watcher:legal_team=Yes/No, watcher:blocking_request=Yes/No",
@@ -13350,7 +13496,7 @@
           },
           {
             "name": "Watcher_Remove",
-            "version": "1.1",
+            "version": "1.2",
             "author": "THA-CERT // YNE",
             "license": "AGPL-V3",
             "description": "Remove domain from Watcher. Required tag: watcher:module=LegitDomain|WebsiteMonitoring",

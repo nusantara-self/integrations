@@ -14,7 +14,56 @@
   "subscription_required": true,
   "free_subscription": false,
   "integrations": {
-    "analyzers": [],
+    "analyzers": [
+      {
+        "name": "JAMFProtect_ComplianceReport",
+        "version": "1.0",
+        "author": "Fabien Bloume, StrangeBee",
+        "license": "AGPL-V3",
+        "description": "Get the JAMF Protect compliance scorecard (pass/fail/disabled technical controls) for a hostname",
+        "dataTypes": [
+          "hostname",
+          "fqdn"
+        ],
+        "file": ".upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json",
+        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json",
+        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json",
+        "integration_type": "external_api"
+      },
+      {
+        "name": "JAMFProtect_GetAlerts",
+        "version": "1.0",
+        "author": "Fabien Bloume, StrangeBee",
+        "license": "AGPL-V3",
+        "description": "Get recent JAMF Protect alerts (analytics matches, device control events, ...) for a hostname",
+        "dataTypes": [
+          "hostname",
+          "fqdn"
+        ],
+        "file": ".upstream/cortex/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json",
+        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json",
+        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json",
+        "integration_type": "external_api"
+      },
+      {
+        "name": "JAMFProtect_ComputerReport",
+        "version": "1.0",
+        "author": "Fabien Bloume, StrangeBee",
+        "license": "AGPL-V3",
+        "description": "Get the JAMF Protect computer/device report (OS, agent version, connection status, plan, full disk access, ...) for a hostname",
+        "dataTypes": [
+          "hostname",
+          "fqdn"
+        ],
+        "file": ".upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json",
+        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json",
+        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json",
+        "integration_type": "external_api"
+      }
+    ],
     "responders": [
       {
         "name": "JAMFProtect_removeHashfromPreventList",
@@ -61,11 +110,11 @@
     ]
   },
   "stats": {
-    "totalAnalyzers": 0,
+    "totalAnalyzers": 3,
     "totalResponders": 2,
     "totalFunctions": 1,
     "totalUseCases": 0,
     "totalExternalIntegrations": 0,
-    "total": 3
+    "total": 6
   }
 }
