@@ -16,14 +16,6 @@ Move a given message into the trash folder
 - **Data Types:** `thehive:case_artifact`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/Gmail/Gmail_DeleteMessage.json)
 
-### Gmail_UnblockDomain `v1.0`
-Remove a message filter for a given domain
-
-- **Author:** David Strassegger, @oscd_initiative
-- **License:** MIT
-- **Data Types:** `thehive:case_artifact`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/Gmail/Gmail_UnblockDomain.json)
-
 ### Gmail_BlockDomain `v1.0`
 Move emails from a given domain to trash
 
@@ -39,3 +31,11 @@ Remove a message filter for a given sender
 - **License:** MIT
 - **Data Types:** `thehive:case_artifact`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/Gmail/Gmail_UnblockSender.json)
+
+### Gmail_UnblockDomain `v1.0`
+Remove a message filter for a given domain
+
+- **Author:** David Strassegger, @oscd_initiative
+- **License:** MIT
+- **Data Types:** `thehive:case_artifact`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/Gmail/Gmail_UnblockDomain.json)
