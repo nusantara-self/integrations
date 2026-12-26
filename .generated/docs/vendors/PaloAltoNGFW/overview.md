@@ -1,45 +1,5 @@
 ## Responders (16)
 
-### PaloAltoNGFW_block_port_for_internal_communication `v2.0.0`
-Block internal port communication
-
-- **Author:** Maxim Konakin, OSCD Initiative
-- **License:** AGPL-V3
-- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_port_for_internal_communication.json)
-
-### PaloAltoNGFW_unblock_internal_domain `v1.0.0`
-Unblock internal domain
-
-- **Author:** Maxim Konakin, OSCD Initiative
-- **License:** AGPL-V3
-- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_internal_domain.json)
-
-### PaloAltoNGFW_unblock_internal_IP_address `v1.0.0`
-Unblock internal ip
-
-- **Author:** Maxim Konakin, OSCD Initiative
-- **License:** AGPL-V3
-- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_internal_IP_address.json)
-
-### PaloAltoNGFW_block_port_for_external_communication `v2.0.0`
-Block external port communication
-
-- **Author:** Maxim Konakin, OSCD Initiative
-- **License:** AGPL-V3
-- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_port_for_external_communication.json)
-
-### PaloAltoNGFW_unblock_external_user `v1.0.0`
-Unblock external user
-
-- **Author:** Maxim Konakin, OSCD Initiative
-- **License:** AGPL-V3
-- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_external_user.json)
-
 ### PaloAltoNGFW_block_external_IP_address `v2.0.0`
 Block external IP address
 
@@ -47,14 +7,6 @@ Block external IP address
 - **License:** AGPL-V3
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_external_IP_address.json)
-
-### PaloAltoNGFW_block_external_domain `v2.0.0`
-Block external domain
-
-- **Author:** Maxim Konakin, OSCD Initiative
-- **License:** AGPL-V3
-- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_external_domain.json)
 
 ### PaloAltoNGFW_unblock_port_for_internal_communication `v1.0.0`
 Unblock internal port communication
@@ -64,21 +16,21 @@ Unblock internal port communication
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_port_for_internal_communication.json)
 
-### PaloAltoNGFW_block_external_user `v1.0.0`
-Block external user
+### PaloAltoNGFW_block_port_for_internal_communication `v2.0.0`
+Block internal port communication
 
 - **Author:** Maxim Konakin, OSCD Initiative
 - **License:** AGPL-V3
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_external_user.json)
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_port_for_internal_communication.json)
 
-### PaloAltoNGFW_block_internal_IP_address `v2.0.0`
-Block internal IP address
+### PaloAltoNGFW_block_external_domain `v2.0.0`
+Block external domain
 
 - **Author:** Maxim Konakin, OSCD Initiative
 - **License:** AGPL-V3
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_internal_IP_address.json)
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_external_domain.json)
 
 ### PaloAltoNGFW_unblock_internal_user `v1.0.0`
 Unblock internal user
@@ -88,13 +40,37 @@ Unblock internal user
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_internal_user.json)
 
-### PaloAltoNGFW_unblock_port_for_external_communication `v1.0.0`
-Unblock external port communication
+### PaloAltoNGFW_unblock_internal_IP_address `v1.0.0`
+Unblock internal ip
 
 - **Author:** Maxim Konakin, OSCD Initiative
 - **License:** AGPL-V3
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_port_for_external_communication.json)
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_internal_IP_address.json)
+
+### PaloAltoNGFW_block_internal_IP_address `v2.0.0`
+Block internal IP address
+
+- **Author:** Maxim Konakin, OSCD Initiative
+- **License:** AGPL-V3
+- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_internal_IP_address.json)
+
+### PaloAltoNGFW_block_external_user `v1.0.0`
+Block external user
+
+- **Author:** Maxim Konakin, OSCD Initiative
+- **License:** AGPL-V3
+- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_external_user.json)
+
+### PaloAltoNGFW_unblock_external_domain `v1.0.0`
+Unblock external domain
+
+- **Author:** Maxim Konakin, OSCD Initiative
+- **License:** AGPL-V3
+- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_external_domain.json)
 
 ### PaloAltoNGFW_block_internal_domain `v2.0.0`
 Block internal domain
@@ -104,6 +80,30 @@ Block internal domain
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_internal_domain.json)
 
+### PaloAltoNGFW_block_port_for_external_communication `v2.0.0`
+Block external port communication
+
+- **Author:** Maxim Konakin, OSCD Initiative
+- **License:** AGPL-V3
+- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_port_for_external_communication.json)
+
+### PaloAltoNGFW_unblock_internal_domain `v1.0.0`
+Unblock internal domain
+
+- **Author:** Maxim Konakin, OSCD Initiative
+- **License:** AGPL-V3
+- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_internal_domain.json)
+
+### PaloAltoNGFW_unblock_port_for_external_communication `v1.0.0`
+Unblock external port communication
+
+- **Author:** Maxim Konakin, OSCD Initiative
+- **License:** AGPL-V3
+- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_port_for_external_communication.json)
+
 ### PaloAltoNGFW_unblock_external_IP_address `v1.0.0`
 Unblock external ip
 
@@ -112,6 +112,14 @@ Unblock external ip
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_external_IP_address.json)
 
+### PaloAltoNGFW_unblock_external_user `v1.0.0`
+Unblock external user
+
+- **Author:** Maxim Konakin, OSCD Initiative
+- **License:** AGPL-V3
+- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_external_user.json)
+
 ### PaloAltoNGFW_block_internal_user `v1.0.0`
 Block internal user
 
@@ -119,11 +127,3 @@ Block internal user
 - **License:** AGPL-V3
 - **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_block_internal_user.json)
-
-### PaloAltoNGFW_unblock_external_domain `v1.0.0`
-Unblock external domain
-
-- **Author:** Maxim Konakin, OSCD Initiative
-- **License:** AGPL-V3
-- **Data Types:** `thehive:alert`, `thehive:case_artifact`, `thehive:case`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/responders/PaloAltoNGFW/PaloAltoNGFW_unblock_external_domain.json)
