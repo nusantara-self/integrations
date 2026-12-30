@@ -13,55 +13,6 @@
   "integrations": {
     "analyzers": [
       {
-        "name": "DomainTools_ReverseWhois",
-        "version": "2.0",
-        "author": "CERT-BDF",
-        "license": "AGPL-V3",
-        "description": "Use DomainTools to get a list of domain names which share the same registrant information.",
-        "dataTypes": [
-          "mail",
-          "ip",
-          "domain",
-          "other"
-        ],
-        "file": ".upstream/cortex/analyzers/DomainTools/DomainTools_ReverseWhois.json",
-        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseWhois.json",
-        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseWhois.json",
-        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_ReverseWhois.json",
-        "integration_type": null
-      },
-      {
-        "name": "DomainTools_HostingHistory",
-        "version": "2.0",
-        "author": "ANSSI",
-        "license": "AGPL-V3",
-        "description": "Use DomainTools to get a list of historical registrant, name servers and IP addresses for a domain name.",
-        "dataTypes": [
-          "domain"
-        ],
-        "file": ".upstream/cortex/analyzers/DomainTools/DomainTools_HostingHistory.json",
-        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_HostingHistory.json",
-        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_HostingHistory.json",
-        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_HostingHistory.json",
-        "integration_type": null
-      },
-      {
-        "name": "DomainTools_Risk",
-        "version": "2.0",
-        "author": "CERT-BDF",
-        "license": "AGPL-V3",
-        "description": "Use DomainTools to get a risk score and evidence details on a domain or fqdn",
-        "dataTypes": [
-          "domain",
-          "fqdn"
-        ],
-        "file": ".upstream/cortex/analyzers/DomainTools/DomainTools_Risk.json",
-        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_Risk.json",
-        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_Risk.json",
-        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_Risk.json",
-        "integration_type": null
-      },
-      {
         "name": "DomainTools_WhoisHistory",
         "version": "2.0",
         "author": "CERT-BDF",
@@ -108,21 +59,18 @@
         "integration_type": null
       },
       {
-        "name": "DomainTools_ReverseIPWhois",
+        "name": "DomainTools_HostingHistory",
         "version": "2.0",
         "author": "ANSSI",
         "license": "AGPL-V3",
-        "description": "Use DomainTools to get a list of IP addresses which share the same registrant information.",
+        "description": "Use DomainTools to get a list of historical registrant, name servers and IP addresses for a domain name.",
         "dataTypes": [
-          "mail",
-          "ip",
-          "domain",
-          "other"
+          "domain"
         ],
-        "file": ".upstream/cortex/analyzers/DomainTools/DomainTools_ReverseIPWhois.json",
-        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseIPWhois.json",
-        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseIPWhois.json",
-        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_ReverseIPWhois.json",
+        "file": ".upstream/cortex/analyzers/DomainTools/DomainTools_HostingHistory.json",
+        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_HostingHistory.json",
+        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_HostingHistory.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_HostingHistory.json",
         "integration_type": null
       },
       {
@@ -139,6 +87,22 @@
         "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_WhoisLookupUnparsed.json",
         "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_WhoisLookupUnparsed.json",
         "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_WhoisLookupUnparsed.json",
+        "integration_type": null
+      },
+      {
+        "name": "DomainTools_Risk",
+        "version": "2.0",
+        "author": "CERT-BDF",
+        "license": "AGPL-V3",
+        "description": "Use DomainTools to get a risk score and evidence details on a domain or fqdn",
+        "dataTypes": [
+          "domain",
+          "fqdn"
+        ],
+        "file": ".upstream/cortex/analyzers/DomainTools/DomainTools_Risk.json",
+        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_Risk.json",
+        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_Risk.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_Risk.json",
         "integration_type": null
       },
       {
@@ -172,6 +136,42 @@
         "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseIP.json",
         "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseIP.json",
         "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_ReverseIP.json",
+        "integration_type": null
+      },
+      {
+        "name": "DomainTools_ReverseWhois",
+        "version": "2.0",
+        "author": "CERT-BDF",
+        "license": "AGPL-V3",
+        "description": "Use DomainTools to get a list of domain names which share the same registrant information.",
+        "dataTypes": [
+          "mail",
+          "ip",
+          "domain",
+          "other"
+        ],
+        "file": ".upstream/cortex/analyzers/DomainTools/DomainTools_ReverseWhois.json",
+        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseWhois.json",
+        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseWhois.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_ReverseWhois.json",
+        "integration_type": null
+      },
+      {
+        "name": "DomainTools_ReverseIPWhois",
+        "version": "2.0",
+        "author": "ANSSI",
+        "license": "AGPL-V3",
+        "description": "Use DomainTools to get a list of IP addresses which share the same registrant information.",
+        "dataTypes": [
+          "mail",
+          "ip",
+          "domain",
+          "other"
+        ],
+        "file": ".upstream/cortex/analyzers/DomainTools/DomainTools_ReverseIPWhois.json",
+        "url": "https://raw.githubusercontent.com/nusantara-self/strangebee-integrations/refs/heads/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseIPWhois.json",
+        "github_url": "https://github.com/nusantara-self/strangebee-integrations/blob/main/.upstream/cortex/analyzers/DomainTools/DomainTools_ReverseIPWhois.json",
+        "upstream_url": "https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/DomainTools/DomainTools_ReverseIPWhois.json",
         "integration_type": null
       }
     ],
