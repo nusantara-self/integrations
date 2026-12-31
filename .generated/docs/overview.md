@@ -17,12 +17,12 @@ Built something useful? Contributions are welcome!
 
 ## 📊 Summary Statistics
 
-- **Total Vendors:** 207
-- **Total Analyzers:** 293
+- **Total Vendors:** 210
+- **Total Analyzers:** 296
 - **Total Responders:** 163
 - **Total Functions:** 7
 - **Total External Integrations:** 10
-- **Total Integrations:** 473
+- **Total Integrations:** 476
 
 ## 📂 Vendors by Category
 
@@ -233,6 +233,7 @@ Built something useful? Contributions are welcome!
 - **[CrowdSec](vendors/Crowdsec/overview.md)** - *Threat Intelligence* - 1 analyzers
 - **[CrowdStrike Falcon](vendors/CrowdstrikeFalcon/overview.md)** - *EDR* - 11 analyzers, 9 responders, 1 functions, 1 external
 - **[CrowdstrikeFalconSandbox](vendors/CrowdstrikeFalconSandbox/overview.md)** - *Uncategorized* - No integrations
+- **[CrtName](vendors/CrtName/overview.md)** - *Uncategorized* - 1 analyzers
 - **[Crtsh](vendors/Crtsh/overview.md)** - *Uncategorized* - 1 analyzers
 - **[CuckooSandbox](vendors/CuckooSandbox/overview.md)** - *Uncategorized* - 2 analyzers
 - **[CyberChef](vendors/CyberChef/overview.md)** - *Uncategorized* - 3 analyzers
@@ -274,6 +275,7 @@ Built something useful? Contributions are welcome!
 - **[Hashdd](vendors/Hashdd/overview.md)** - *Uncategorized* - 2 analyzers
 - **[Have I Been Pwned](vendors/HIBP/overview.md)** - *Breach Intelligence* - 1 analyzers
 - **[Hippocampe](vendors/Hippocampe/overview.md)** - *Uncategorized* - No integrations
+- **[HudsonRockCavalier](vendors/HudsonRockCavalier/overview.md)** - *Uncategorized* - 1 analyzers
 - **[Hunter.io](vendors/Hunterio/overview.md)** - *OSINT & Enrichment* - 1 analyzers
 - **[Hybrid Analysis](vendors/HybridAnalysis/overview.md)** - *Malware Analysis* - 1 analyzers
 - **[IBM QRadar](vendors/IBMQRadar/overview.md)** - *Uncategorized* - 1 responders
@@ -377,6 +379,7 @@ Built something useful? Contributions are welcome!
 - **[Tines](vendors/Tines/overview.md)** - *SOAR & Automation* - 1 external
 - **[TorBlutmagie](vendors/TorBlutmagie/overview.md)** - *Uncategorized* - 1 analyzers
 - **[TorProject](vendors/TorProject/overview.md)** - *Uncategorized* - 1 analyzers
+- **[Tranco](vendors/Tranco/overview.md)** - *Uncategorized* - 1 analyzers
 - **[Triage](vendors/Triage/overview.md)** - *Uncategorized* - 1 analyzers
 - **[TweetFeed](vendors/TweetFeed/overview.md)** - *Uncategorized* - 1 analyzers
 - **[UnshortenLink](vendors/UnshortenLink/overview.md)** - *Uncategorized* - 1 analyzers

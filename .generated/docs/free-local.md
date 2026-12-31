@@ -4,9 +4,9 @@ Integrations that are either free to use or run locally without external depende
 
 ## Summary
 
-- **Total Analyzers:** 86 (14 local, 72 free)
+- **Total Analyzers:** 89 (14 local, 75 free)
 - **Total Responders:** 14 (2 local, 12 free)
-- **Total Integrations:** 100
+- **Total Integrations:** 103
 
 ## Analyzers
 
@@ -235,6 +235,16 @@ Query Crowdsec API
 </details>
 
 <details>
+<summary><strong>CrtName</strong> <code>v1.0</code> [Free] - CrtName</summary>
+
+**Vendor:** [CrtName](vendors/CrtName/overview)
+**Data Types:** `domain`, `fqdn`, `url`
+
+List the subdomains of a domain seen in Certificate Transparency logs, with their first-seen dates, using crt.name.
+
+</details>
+
+<details>
 <summary><strong>Crt_sh_Transparency_Logs</strong> <code>v1.0</code> [Free] - Crtsh</summary>
 
 **Vendor:** [Crtsh](vendors/Crtsh/overview)
@@ -331,6 +341,16 @@ Determine whether a hash is good or bad; if good then list what it is.
 **Data Types:** `hash`
 
 Determine whether a hash is good or bad.
+
+</details>
+
+<details>
+<summary><strong>HudsonRockCavalier</strong> <code>v1.0</code> [Free] - HudsonRockCavalier</summary>
+
+**Vendor:** [HudsonRockCavalier](vendors/HudsonRockCavalier/overview)
+**Data Types:** `mail`, `domain`, `fqdn`, `ip`, `other`
+
+Check whether an email, username, IP address or domain appears in infostealer logs, using Hudson Rock Cavalier.
 
 </details>
 
@@ -761,6 +781,16 @@ Check an IP, domain, URL or hash against ThreatFox (abuse.ch), a free platform f
 **Data Types:** `ip`, `domain`, `fqdn`
 
 Query https://torstatus.rueckgr.at/query_export.php/Tor_query_EXPORT.csv (formerly TorBlutmagie) for TOR exit nodes IP addresses or names.
+
+</details>
+
+<details>
+<summary><strong>Tranco</strong> <code>v1.0</code> [Free] - Tranco</summary>
+
+**Vendor:** [Tranco](vendors/Tranco/overview)
+**Data Types:** `domain`, `fqdn`
+
+Get the popularity rank of a domain in the Tranco top 1 million list.
 
 </details>
 

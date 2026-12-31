@@ -2,13 +2,17 @@
 
 ## Statistics
 
-- **Total Vendors:** 207
-- **Total Analyzers:** 293
+- **Total Vendors:** 210
+- **Total Analyzers:** 296
 - **Total Responders:** 163
 - **Total Functions:** 7
 - **Total External Integrations:** 10
-- **Total Integrations:** 473
+- **Total Integrations:** 476
 
 ## Changes
 
-No changes detected.
+### ✅ Added Vendors (3)
+
+- `CrtName`
+- `HudsonRockCavalier`
+- `Tranco`

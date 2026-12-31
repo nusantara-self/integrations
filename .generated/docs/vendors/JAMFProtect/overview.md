@@ -1,12 +1,12 @@
 ## Analyzers (3)
 
-### JAMFProtect_ComplianceReport `v1.0`
-Get the JAMF Protect compliance scorecard (pass/fail/disabled technical controls) for a hostname
+### JAMFProtect_ComputerReport `v1.0`
+Get the JAMF Protect computer/device report (OS, agent version, connection status, plan, full disk access, ...) for a hostname
 
 - **Author:** Fabien Bloume, StrangeBee
 - **License:** AGPL-V3
 - **Data Types:** `hostname`, `fqdn`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json)
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json)
 
 ### JAMFProtect_GetAlerts `v1.0`
 Get recent JAMF Protect alerts (analytics matches, device control events, ...) for a hostname
@@ -16,13 +16,13 @@ Get recent JAMF Protect alerts (analytics matches, device control events, ...) f
 - **Data Types:** `hostname`, `fqdn`
 - **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_GetAlerts.json)
 
-### JAMFProtect_ComputerReport `v1.0`
-Get the JAMF Protect computer/device report (OS, agent version, connection status, plan, full disk access, ...) for a hostname
+### JAMFProtect_ComplianceReport `v1.0`
+Get the JAMF Protect compliance scorecard (pass/fail/disabled technical controls) for a hostname
 
 - **Author:** Fabien Bloume, StrangeBee
 - **License:** AGPL-V3
 - **Data Types:** `hostname`, `fqdn`
-- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_ComputerReport.json)
+- **Configuration:** [View config](https://github.com/TheHive-Project/Cortex-Analyzers/blob/master/analyzers/JAMFProtect/JAMFProtect_ComplianceReport.json)
 
 ---
 
